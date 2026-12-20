@@ -1,0 +1,25 @@
+RESUMEN DEL ANALISIS - USO DE PROYECTORES/AIRES EN AULAS
+=======================================================
+
+Dias habiles analizados: 15
+Total de registros (clases): 337
+Promedio de minutos desperdiciados por clase: 18.0 min
+Total de horas desperdiciadas en el periodo: 101.2 horas
+
+Desperdicio promedio por aula (minutos):
+aula
+Aula 203         19.2
+Aula 204         19.1
+Aula 102         18.8
+Aula 101         17.5
+Lab Computo 1    15.6
+
+Desperdicio promedio por dia de la semana (minutos):
+Lunes        18.2
+Martes       17.9
+Miercoles    20.1
+Jueves       17.4
+Viernes      16.5
+
+Costo desperdiciado en el periodo: S/ 141.73
+Costo mensual estimado: S/ 207.87

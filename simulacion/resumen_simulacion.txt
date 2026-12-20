@@ -1,0 +1,11 @@
+RESUMEN DE SIMULACION MONTE CARLO
+========================================
+
+Simulaciones ejecutadas: 2000
+Sensor configurado a: 5 min de inactividad
+
+Costo mensual promedio actual: S/ 207.18
+Costo mensual promedio con sensor: S/ 50.83
+Ahorro mensual promedio: S/ 156.35
+Porcentaje de ahorro: 75.5%
+Ahorro proyectado anual: S/ 1876.19
