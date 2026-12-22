@@ -20,9 +20,9 @@ from fpdf import FPDF
 # Rutas de los archivos de entrada (ajusta si tu estructura es distinta)
 # ---------------------------------------------------------
 RUTA_BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESUMEN_ANALISIS = os.path.join(RUTA_BASE, "python", "resumen_analisis.txt")
+RESUMEN_ANALISIS = os.path.join(RUTA_BASE, "Python", "resumen_analisis.txt")
 RESUMEN_SIMULACION = os.path.join(RUTA_BASE, "simulacion", "resumen_simulacion.txt")
-GRAFICOS_DIR = os.path.join(RUTA_BASE, "python")
+GRAFICOS_DIR = os.path.join(RUTA_BASE, "Python")
 
 SALIDA_PDF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reporte_final.pdf")
 
