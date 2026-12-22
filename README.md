@@ -91,7 +91,6 @@ proyecto_integrador/
     ├── generar_reporte.py
     └── reporte_final.pdf
 ```
-
 ## Autor
 
-[Tu nombre] — Ingeniería de Sistemas, UNH
+Miranda Paypay Jozsel Lenin — Ingeniería de Sistemas, UNH
