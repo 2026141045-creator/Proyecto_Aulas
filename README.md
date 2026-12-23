@@ -91,6 +91,6 @@ proyecto_integrador/
     ├── generar_reporte.py
     └── reporte_final.pdf
 ```
-## Autor
+## Autor: Miranda Paypay Jozsel Lenin
 
 Miranda Paypay Jozsel Lenin — Ingeniería de Sistemas, UNH
