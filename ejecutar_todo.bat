@@ -1,29 +1,30 @@
 @echo off
+set "PATH=%LOCALAPPDATA%\Programs\Python\Python313;%PATH%"
 echo =====================================================
 echo   PROYECTO INTEGRADOR - EJECUCION COMPLETA
 echo =====================================================
 echo.
 
 echo [1/3] Instalando librerias necesarias...
-py -m pip install pandas matplotlib fpdf2 --quiet
+python -m pip install pandas matplotlib fpdf2 --quiet
 echo.
 
 echo [2/3] Generando datos y analisis (Unidad I - Python)...
 cd Python
-py generar_datos.py
-py analisis.py
+python generar_datos.py
+python analisis.py
 cd ..
 echo.
 
 echo [3/3] Corriendo simulacion Monte Carlo (Unidad III)...
 cd simulacion
-py simulacion_monte_carlo.py
+python simulacion_monte_carlo.py
 cd ..
 echo.
 
 echo [4/4] Generando reporte automatizado (Unidad IV)...
 cd automatizacion
-py generar_reporte.py
+python generar_reporte.py
 cd ..
 echo.
 
